@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**Kwaaylead/Kwaaylead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a student, living in Germany who is interested in Computer Science, Tech and Engineering.
+I don't have any notable project (yet), but I'm looking forward to start a big project that will make me proud to share them.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ## Skills: 
+ 
+   Languages: 
+  - German language (Natively)
+  - English (~ B1-B2)
+
+   Technologies:
+  - Java (My currently most used language)
+  - HTML & CSS 
+  - C/C++ (currently trying to get into)
+
+
+  ## Other intrest:
+
+   Literature:
+   - I love Manga, my favorite are Oyasumi Punpun, Jojo's Bizarre Adventure and Chainsaw Man
+  - I also read Light Novels, here my favorites are the Monogatari Series and Mushou Tensei
+  - I try getting into classical Literatur and I have already read The Metamorphosis from Franz Kafka
+    
+   Video Essays:
+  - This is probably my (currently) most watched kind of media, I am obsessed with way to long deep dives into some niche things
