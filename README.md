@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 I am a student, living in Germany who is interested in Computer Science, Tech and Engineering.
-I don't have any notable project (yet), but I'm looking forward to start a big project that will make me proud to share them.
+I don't have any notable project (yet), but I'm looking forward, when I am confident enough, to start a big project that will make me proud to share it.
 
 
  ## Skills: 
